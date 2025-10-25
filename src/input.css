@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --playfairFont: "Playfair Display", serif;
+  --poppinsFont: "Poppins", sans-serif;
+  --interFont: "Inter", sans-serif;
+  --plusJakarta: "Plus Jakarta Sans", sans-serif;
+}
+
+
+.poppinsFont {
+  font-family: var(--poppinsFont);
+}
+
+.playfairFont {
+  font-family: var(--playfairFont);
+}
+
+.interFont{
+  font-family: var(--interFont);
+}
